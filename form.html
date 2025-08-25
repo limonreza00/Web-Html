@@ -7,5 +7,48 @@
 </head>
 <body>
     <h1>Practicing Form</h1>
+    <form action="/myDatabaseLocation" , method="post">
+        <!-- input user for short text -->
+        <label for="title">Title</label>
+        <input type="text" id="title" name="title" placeholder="Title">
+        <br><br>
+        <!-- input user for long text -->
+        <label for="content">Content</label>
+        <textarea id="content" name="content" placeholder="Content"  rows="5" cols="30"></textarea>
+        <br><br>
+        <!-- input user for file upload -->
+        <label for="myFile">Upload a file</label>
+        <input type="file" id="myFile" name="myFile">
+        <br><br>
+        <!-- Dropdown menu -->
+        <label for="category">Category</label>
+        <select id="category" name="category">
+            <option value="news">News</option>
+            <option value="updates">Updates</option>
+            <option value="events">Events</option>
+        </select>
+        <br><br>
+        <!-- Cheack Box for multiple options -->
+        <label>Tags</label>
+        <input type="checkbox" id="tag1" name="tags" value="tag1">
+        <label for="tag1">Tag 1</label>
+        <input type="checkbox" id="tag2" name="tags" value="tag2">
+        <label for="tag2">Tag 2</label>
+        <input type="checkbox" id="tag3" name="tags" value="tag3">
+        <label for="tag3">Tag 3</label>
+        <br><br>
+        <!-- Radio Buttons for single option -->
+        <label>Priority</label>
+        <input type="radio" id="high" name="priority" value="high">
+        <label for="high">High</label>
+        <input type="radio" id="medium" name="priority" value="medium">
+        <label for="medium">Medium</label>
+        <input type="radio" id="low" name="priority" value="low">
+        <label for="low">Low</label>
+        <br><br>
+        <button type="submit">Submit</button>
+
+
+    </form>
 </body>
 </html>
